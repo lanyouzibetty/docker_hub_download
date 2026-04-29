@@ -1,2 +1,2 @@
 # from elevenjiang/dexnet:Retest
-docker pull ad8857/contact-graspnet
+from ad8857/contact-graspnet
